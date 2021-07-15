@@ -2,11 +2,12 @@ For a super simple setup of Discord Bot, check out the [Example Usage](https://g
 
 For a complete setup of an application, check out the [example](https://github.com/definitive-networks/discord-bot/tree/main/example) folder provided.
 
-## Table of Contents
-### Getting Started
+---
+
+#### Getting Started
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
-### Classes
+#### Documentation
 - [Client.js](https://github.com/definitive-networks/discord-bot/wiki/Client)
 - [CommandsCollection.js](https://github.com/definitive-networks/discord-bot/wiki/CommandsCollection)
 - [DatabaseManager.js](https://github.com/definitive-networks/discord-bot/wiki/DatabaseManager)
