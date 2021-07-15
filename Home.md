@@ -2,6 +2,8 @@ For a super simple setup of Discord Bot, check out the [Example Usage](https://g
 
 For a complete setup of an application, check out the [example](https://github.com/definitive-networks/discord-bot/tree/main/example) folder provided.
 
+For other various examples, check out the [FAQ](https://github.com/definitive-networks/discord-bot/wiki/FAQ).
+
 ---
 
 #### Getting Started
