@@ -1,7 +1,7 @@
-### Table of Contents
+## Table of Contents
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
-#### Classes
+### Classes
 - [Client.js](https://github.com/definitive-networks/discord-bot/wiki/Client)
 - [CommandsCollection.js](https://github.com/definitive-networks/discord-bot/wiki/CommandsCollection)
-- [DatabaseManager.js]((https://github.com/definitive-networks/discord-bot/wiki/DatabaseManager)
+- [DatabaseManager.js](https://github.com/definitive-networks/discord-bot/wiki/DatabaseManager)
