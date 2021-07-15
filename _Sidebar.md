@@ -1,4 +1,5 @@
 ## Table of Contents
+### [Getting Started]((https://github.com/definitive-networks/discord-bot/wiki/Getting-Started)
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
 ### Classes
