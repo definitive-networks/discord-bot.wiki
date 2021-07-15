@@ -1,4 +1,4 @@
-## [Table of Contents](https://github.com/definitive-networks/discord-bot/wiki/Home)
+## [Home](https://github.com/definitive-networks/discord-bot/wiki/Home)
 ### Getting Started
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
