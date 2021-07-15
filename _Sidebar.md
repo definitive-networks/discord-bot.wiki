@@ -1,7 +1,7 @@
 ## Table of Contents
 ### General
 - [Home](https://github.com/definitive-networks/discord-bot/wiki/Home)
-- [FAQ]((https://github.com/definitive-networks/discord-bot/wiki/FAQ)
+- [FAQ](https://github.com/definitive-networks/discord-bot/wiki/FAQ)
 ### Getting Started
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
