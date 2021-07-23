@@ -1,6 +1,6 @@
 To begin adding commands you'll need to ensure you have a commands folder designated.
 
-By default this is either the `commandsDir`, or a "commands" folder within the `botDir`, specified when constructing a new [BotClient](https://github.com/wiki/BotClient.js).
+By default this is either the `commandsDir`, or a "commands" folder within the `botDir`, specified when constructing a new [BotClient](https://github.com/definitive-network/discord-bot/wiki/BotClient).
 
 Feel free to create subfolders within your commands' folder if you wish to better organize your commands.
 
