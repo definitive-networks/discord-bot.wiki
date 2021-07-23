@@ -10,6 +10,6 @@ For other various examples, check out the [FAQ](https://github.com/definitive-ne
 - [Adding Events](https://github.com/definitive-networks/discord-bot/wiki/Adding-Events)
 - [Adding Commands](https://github.com/definitive-networks/discord-bot/wiki/Adding-Commands)
 #### Documentation
-- [Client.js](https://github.com/definitive-networks/discord-bot/wiki/Client)
-- [CommandsCollection.js](https://github.com/definitive-networks/discord-bot/wiki/CommandsCollection)
+- [BotClient.js](https://github.com/definitive-networks/discord-bot/wiki/BotClient)
+- [Command.js](https://github.com/definitive-networks/discord-bot/wiki/Command)
 - [DatabaseManager.js](https://github.com/definitive-networks/discord-bot/wiki/DatabaseManager)
